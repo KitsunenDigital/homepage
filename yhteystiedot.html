@@ -98,13 +98,14 @@
   <script>
     const form = document.getElementById("contact-form");
     const statusBox = document.getElementById("form-status");
+    const submitBtn = form.querySelector('button[type="submit"]');
 
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       const formData = new FormData(form);
       const accessKey = formData.get("access_key");
 
-      if (!accessKey || accessKey === "6eabb360-aef2-4559-b145-18e9b2542fed") {
+      if (!accessKey || accessKey === "YOUR_WEB3FORMS_ACCESS_KEY") {
         statusBox.className = "form-status error";
         statusBox.textContent =
           "Lomakkeen Web3Forms-avain puuttuu vielä. Lisää access_key tiedostoon yhteystiedot.html.";
@@ -112,7 +113,9 @@
       }
 
       statusBox.className = "form-status";
-      statusBox.style.display = "none";
+      statusBox.textContent = "";
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Lähetetään...";
 
       try {
         const response = await fetch(form.action, {
@@ -135,6 +138,9 @@
         statusBox.className = "form-status error";
         statusBox.textContent =
           "Verkkovirhe viestiä lähetettäessä. Tarkista verkkoyhteys ja yritä uudelleen.";
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = "Lähetä viesti";
       }
     });
   </script>
