@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
+  <!-- Kultamitali (Kultatukija - 6 €) -->
+  <circle cx="12" cy="12" r="9" fill="#FBBF24" stroke="#D97706" stroke-width="1.6"/>
+  <circle cx="12" cy="12" r="6.5" fill="none" stroke="#FEF3C7" stroke-width="1.2"/>
+  <path d="M12 7.5l1.35 2.75 3.05.44-2.2 2.14.52 3.03L12 14.43l-2.72 1.43.52-3.03-2.2-2.14 3.05-.44L12 7.5z"
+        fill="#FEF3C7" stroke="#D97706" stroke-width="0.9" stroke-linejoin="round"/>
+</svg>

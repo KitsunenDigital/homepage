@@ -1,0 +1,20 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+  <!-- Peukku ylös (Tukija - 3 €) -->
+  <path
+      android:pathData="M7,10 L7,20 L4,20 C3.17,20 2.5,19.33 2.5,18.5 L2.5,11.5 C2.5,10.67 3.17,10 4,10 Z"
+      android:fillColor="#FFA7F3D0"
+      android:strokeColor="#FF10B981"
+      android:strokeWidth="1.8"
+      android:strokeLineJoin="round"/>
+  <path
+      android:pathData="M7,10 L10.2,3.8 C10.85,2.55 12.6,2.85 13.5,4.6 L13.5,9 L18.6,9 C19.85,9 20.8,10.18 20.55,11.43 L19.2,17.63 C18.98,18.72 18.08,19.5 17.05,19.5 L7,19.5 Z"
+      android:fillColor="#FFECFDF5"
+      android:strokeColor="#FF10B981"
+      android:strokeWidth="1.8"
+      android:strokeLineCap="round"
+      android:strokeLineJoin="round"/>
+</vector>

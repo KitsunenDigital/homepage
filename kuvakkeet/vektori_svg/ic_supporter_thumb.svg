@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="100%" height="100%">
+  <!-- Peukku ylös (Tukija - 3 €) -->
+  <path d="M7 10v10H4a1.5 1.5 0 0 1-1.5-1.5v-7A1.5 1.5 0 0 1 4 10h3z"
+        fill="#A7F3D0" stroke="#10B981" stroke-width="1.8" stroke-linejoin="round"/>
+  <path d="M7 10l3.2-6.2A1.8 1.8 0 0 1 13.5 4.6V9h5.1a2 2 0 0 1 1.95 2.43l-1.35 6.2A2.2 2.2 0 0 1 17.05 19.5H7V10z"
+        fill="#ECFDF5" stroke="#10B981" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
